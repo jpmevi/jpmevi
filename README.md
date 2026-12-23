@@ -90,11 +90,37 @@ A paper kite flies with real wind physics, comes apart into its pieces, gets bui
 - **Keyboard access** and respect for reduced motion.
 - **Security from the start:** validated input, strict content policies and no secrets in the code.
 
-## Tools
+## Skills
 
-**Interface:** TypeScript, React, Next.js, Three.js, WebGL, MapLibre, React Flow<br>
-**Server:** Node.js, NestJS, PostgreSQL, Drizzle, Zod, Stripe, AWS Lambda<br>
-**Quality and delivery:** Playwright, Vitest, GitHub Actions, Docker, Vercel, Neon
+**Frontend and mobile**
+
+<p><img src="images/skills/react.svg" alt="React" height="38">
+<img src="images/skills/nextjs.svg" alt="Next.js" height="38">
+<img src="images/skills/typescript.svg" alt="TypeScript" height="38">
+<img src="images/skills/react-native.svg" alt="React Native" height="38">
+<img src="images/skills/vue.svg" alt="Vue" height="38">
+<img src="images/skills/tailwind-css.svg" alt="Tailwind CSS" height="38">
+<img src="images/skills/threejs.svg" alt="Three.js" height="38"></p>
+
+**Backend**
+
+<p><img src="images/skills/nodejs.svg" alt="Node.js" height="38">
+<img src="images/skills/nestjs.svg" alt="NestJS" height="38">
+<img src="images/skills/laravel.svg" alt="Laravel" height="38">
+<img src="images/skills/python.svg" alt="Python" height="38">
+<img src="images/skills/graphql.svg" alt="GraphQL" height="38"></p>
+
+**Data**
+
+<p><img src="images/skills/postgresql.svg" alt="PostgreSQL" height="38">
+<img src="images/skills/mysql.svg" alt="MySQL" height="38">
+<img src="images/skills/mongodb.svg" alt="MongoDB" height="38"></p>
+
+**Cloud and delivery**
+
+<p><img src="images/skills/aws.svg" alt="AWS" height="38">
+<img src="images/skills/docker.svg" alt="Docker" height="38">
+<img src="images/skills/github-actions.svg" alt="GitHub Actions" height="38"></p>
 
 ## Have something to build?
 
