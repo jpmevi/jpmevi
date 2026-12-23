@@ -1,12 +1,14 @@
-<p><img src="images/banner-en.webp" alt="Juan Pablo Meza, full-stack developer in Guatemala, UTC−6. Five slices of his projects: a delivery map, a workflow, a booking calendar, a 3D cabin at night and a paper kite." width="100%"></p>
+<p><picture><source media="(prefers-reduced-motion: reduce)" srcset="images/banner-en-still.webp"><img src="images/banner-en.webp" alt="Juan Pablo Meza, full-stack developer in Guatemala, UTC−6. Five slices of his projects: a delivery map, a workflow, a booking calendar, a 3D cabin at night and a paper kite." width="100%"></picture></p>
 
 I build complete web products: the interface people touch, the server behind it and the database that keeps it honest. The five projects below are online, so you can try each one before reading any code.
+
+<p><a href="https://www.upwork.com/freelancers/~01f597e0b783ebc0e2"><img src="images/upwork-en.png" alt="Hire me on Upwork" height="44"></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/juanmezavi/"><img src="images/linkedin-en.png" alt="Message me on LinkedIn" height="44"></a></p>
 
 [Leer en español](README.es.md)
 
 ## Projects
 
-<p><a href="https://despacho-live-operations.vercel.app"><img src="images/despacho.webp" alt="Despacho: map of Guatemala City with couriers, recalculated routes and new arrival times" width="100%"></a></p>
+<p><a href="https://despacho-live-operations.vercel.app"><picture><source media="(prefers-reduced-motion: reduce)" srcset="images/despacho-still.webp"><img src="images/despacho.webp" alt="Despacho: a street is closed on the map of Guatemala City, routes are recalculated and arrival times change" width="100%"></picture></a></p>
 
 ### Despacho, live delivery dispatch
 
@@ -19,7 +21,7 @@ Forty couriers move through the real streets of Guatemala City. Close a street a
 
 <br>
 
-<p><a href="https://antesala-desk.vercel.app/en"><img src="images/antesala.webp" alt="Antesala: a customer conversation next to a calendar with the times on offer" width="100%"></a></p>
+<p><a href="https://antesala-desk.vercel.app/en"><picture><source media="(prefers-reduced-motion: reduce)" srcset="images/antesala-still.webp"><img src="images/antesala.webp" alt="Antesala: a customer books a dental cleaning by chat and the appointment appears on the calendar" width="100%"></picture></a></p>
 
 ### Antesala, a receptionist that books appointments
 
@@ -32,7 +34,7 @@ A customer writes or speaks, and gets an answer, a free time and a booking. The 
 
 <br>
 
-<p><a href="https://relevo-workflow-builder.vercel.app"><img src="images/relevo.webp" alt="Relevo: an order travelling through connected blocks while one of them retries" width="100%"></a></p>
+<p><a href="https://relevo-workflow-builder.vercel.app"><picture><source media="(prefers-reduced-motion: reduce)" srcset="images/relevo-still.webp"><img src="images/relevo.webp" alt="Relevo: an order travels through connected blocks, the invoice fails twice, retries and finishes" width="100%"></picture></a></p>
 
 ### Relevo, a visual workflow builder
 
@@ -45,7 +47,7 @@ Connect blocks on a line and watch real data travel through them: an order arriv
 
 <br>
 
-<p><a href="https://ocote-cabins.vercel.app/en"><img src="images/ocote.webp" alt="Ocote: a dark timber cabin at night in 3D, with size, wood and window options" width="100%"></a></p>
+<p><a href="https://ocote-cabins.vercel.app/en"><picture><source media="(prefers-reduced-motion: reduce)" srcset="images/ocote-still.webp"><img src="images/ocote.webp" alt="Ocote: a 3D cabin grows, changes wood and goes from day to night while the price updates" width="100%"></picture></a></p>
 
 ### Ocote, a 3D product configurator with checkout
 
@@ -58,7 +60,7 @@ Design a timber cabin in 3D, by day or by night, and see the price follow every 
 
 <br>
 
-<p><a href="https://barlovento-landing.vercel.app/en"><img src="images/barlovento.webp" alt="Barlovento: a large paper kite over a yellow page" width="100%"></a></p>
+<p><a href="https://barlovento-landing.vercel.app/en"><picture><source media="(prefers-reduced-motion: reduce)" srcset="images/barlovento-still.webp"><img src="images/barlovento.webp" alt="Barlovento: a paper kite is pulled by the cursor, comes apart and is built again step by step" width="100%"></picture></a></p>
 
 ### Barlovento, a landing page with one flying kite
 
@@ -93,3 +95,9 @@ A paper kite flies with real wind physics, comes apart into its pieces, gets bui
 **Interface:** TypeScript, React, Next.js, Three.js, WebGL, MapLibre, React Flow<br>
 **Server:** Node.js, NestJS, PostgreSQL, Drizzle, Zod, Stripe, AWS Lambda<br>
 **Quality and delivery:** Playwright, Vitest, GitHub Actions, Docker, Vercel, Neon
+
+## Have something to build?
+
+Tell me what you need and which of these projects comes closest. That is enough to start.
+
+<p><a href="https://www.upwork.com/freelancers/~01f597e0b783ebc0e2"><img src="images/upwork-en.png" alt="Hire me on Upwork" height="44"></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/juanmezavi/"><img src="images/linkedin-en.png" alt="Message me on LinkedIn" height="44"></a></p>

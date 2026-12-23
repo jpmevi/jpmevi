@@ -1,12 +1,14 @@
-<p><img src="images/banner-es.webp" alt="Juan Pablo Meza, desarrollador fullstack en Guatemala, UTC−6. Cinco franjas de sus proyectos: un mapa de entregas, un flujo de trabajo, un calendario de citas, una cabaña en 3D de noche y un barrilete de papel." width="100%"></p>
+<p><picture><source media="(prefers-reduced-motion: reduce)" srcset="images/banner-es-still.webp"><img src="images/banner-es.webp" alt="Juan Pablo Meza, desarrollador fullstack en Guatemala, UTC−6. Cinco franjas de sus proyectos: un mapa de entregas, un flujo de trabajo, un calendario de citas, una cabaña en 3D de noche y un barrilete de papel." width="100%"></picture></p>
 
 Construyo productos web completos: la interfaz que la gente toca, el servidor que hay detrás y la base de datos que mantiene todo en orden. Los cinco proyectos de abajo están en línea, así que podés probarlos antes de leer una línea de código.
+
+<p><a href="https://www.upwork.com/freelancers/~01f597e0b783ebc0e2"><img src="images/upwork-es.png" alt="Contratame en Upwork" height="44"></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/juanmezavi/"><img src="images/linkedin-es.png" alt="Escribime en LinkedIn" height="44"></a></p>
 
 [Read in English](README.md)
 
 ## Proyectos
 
-<p><a href="https://despacho-live-operations.vercel.app"><img src="images/despacho.webp" alt="Despacho: mapa de la Ciudad de Guatemala con repartidores, rutas recalculadas y nuevas horas de llegada" width="100%"></a></p>
+<p><a href="https://despacho-live-operations.vercel.app"><picture><source media="(prefers-reduced-motion: reduce)" srcset="images/despacho-still.webp"><img src="images/despacho.webp" alt="Despacho: se cierra una calle en el mapa de la Ciudad de Guatemala, se recalculan las rutas y cambian las horas de llegada" width="100%"></picture></a></p>
 
 ### Despacho, entregas en vivo
 
@@ -19,7 +21,7 @@ Cuarenta repartidores se mueven por las calles reales de la Ciudad de Guatemala.
 
 <br>
 
-<p><a href="https://antesala-desk.vercel.app/es"><img src="images/antesala.webp" alt="Antesala: la conversación con un cliente junto a un calendario con los horarios ofrecidos" width="100%"></a></p>
+<p><a href="https://antesala-desk.vercel.app/es"><picture><source media="(prefers-reduced-motion: reduce)" srcset="images/antesala-still.webp"><img src="images/antesala.webp" alt="Antesala: un cliente agenda una limpieza dental por chat y la cita aparece en el calendario" width="100%"></picture></a></p>
 
 ### Antesala, una recepcionista que agenda citas
 
@@ -32,7 +34,7 @@ El cliente escribe o habla, y recibe una respuesta, un horario libre y su cita. 
 
 <br>
 
-<p><a href="https://relevo-workflow-builder.vercel.app"><img src="images/relevo.webp" alt="Relevo: un pedido recorre bloques conectados mientras uno de ellos reintenta" width="100%"></a></p>
+<p><a href="https://relevo-workflow-builder.vercel.app"><picture><source media="(prefers-reduced-motion: reduce)" srcset="images/relevo-still.webp"><img src="images/relevo.webp" alt="Relevo: un pedido recorre bloques conectados, la factura falla dos veces, reintenta y termina" width="100%"></picture></a></p>
 
 ### Relevo, un constructor visual de flujos
 
@@ -45,7 +47,7 @@ Conectá bloques sobre una línea y mirá cómo viajan los datos: entra un pedid
 
 <br>
 
-<p><a href="https://ocote-cabins.vercel.app/es"><img src="images/ocote.webp" alt="Ocote: una cabaña de madera oscura de noche en 3D, con opciones de tamaño, madera y ventanas" width="100%"></a></p>
+<p><a href="https://ocote-cabins.vercel.app/es"><picture><source media="(prefers-reduced-motion: reduce)" srcset="images/ocote-still.webp"><img src="images/ocote.webp" alt="Ocote: una cabaña en 3D crece, cambia de madera y pasa del día a la noche mientras el precio se actualiza" width="100%"></picture></a></p>
 
 ### Ocote, un configurador de producto en 3D con pago
 
@@ -58,7 +60,7 @@ Diseñá una cabaña de madera en 3D, de día o de noche, y mirá cómo el preci
 
 <br>
 
-<p><a href="https://barlovento-landing.vercel.app"><img src="images/barlovento.webp" alt="Barlovento: un barrilete de papel enorme sobre una página amarilla" width="100%"></a></p>
+<p><a href="https://barlovento-landing.vercel.app"><picture><source media="(prefers-reduced-motion: reduce)" srcset="images/barlovento-still.webp"><img src="images/barlovento.webp" alt="Barlovento: el cursor jala un barrilete de papel, que se desarma y se vuelve a armar paso a paso" width="100%"></picture></a></p>
 
 ### Barlovento, una landing page con un barrilete que vuela
 
@@ -93,3 +95,9 @@ Un barrilete de papel vuela con física de viento, se desarma en sus piezas, se 
 **Interfaz:** TypeScript, React, Next.js, Three.js, WebGL, MapLibre, React Flow<br>
 **Servidor:** Node.js, NestJS, PostgreSQL, Drizzle, Zod, Stripe, AWS Lambda<br>
 **Calidad y entrega:** Playwright, Vitest, GitHub Actions, Docker, Vercel, Neon
+
+## ¿Tenés algo que construir?
+
+Contame qué necesitás y cuál de estos proyectos se parece más. Con eso alcanza para empezar.
+
+<p><a href="https://www.upwork.com/freelancers/~01f597e0b783ebc0e2"><img src="images/upwork-es.png" alt="Contratame en Upwork" height="44"></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/juanmezavi/"><img src="images/linkedin-es.png" alt="Escribime en LinkedIn" height="44"></a></p>
